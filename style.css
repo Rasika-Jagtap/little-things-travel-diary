@@ -1,0 +1,448 @@
+
+/* ===== COLOURS AND BASIC STYLES ===== */
+
+:root {
+    --paper: #f5eddf;
+    --paper-dark: #e8d7bb;
+    --green: #354b3d;
+    --green-light: #526b57;
+    --ink: #343b30;
+    --brown: #997a4f;
+    --cream: #fffaf0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "DM Sans", sans-serif;
+    line-height: 1.8;
+}
+
+h1, h2, h3 {
+    font-family: "Playfair Display", serif;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.handwritten {
+    font-family: "Caveat", cursive;
+    font-size: 1.5rem;
+    color: var(--green);
+}
+
+.eyebrow {
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    font-weight: 600;
+    color: var(--brown);
+    margin-bottom: 20px;
+}
+
+
+/* ===== NAVIGATION ===== */
+
+.diary-nav {
+    background: var(--paper);
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(53, 75, 61, 0.2);
+}
+
+.navbar-brand {
+    font-family: "Playfair Display", serif;
+    font-size: 1.5rem;
+    color: var(--green);
+}
+
+.navbar-brand span {
+    color: var(--brown);
+}
+
+.nav-link {
+    color: var(--green);
+    font-size: 0.9rem;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: var(--brown);
+}
+
+
+/* ===== HERO ===== */
+
+.hero-section {
+    background: var(--green);
+    color: var(--cream);
+    padding: 100px 0 110px;
+    overflow: hidden;
+}
+
+.hero-section .eyebrow {
+    color: #d9bd8c;
+}
+
+.hero-section h1 {
+    font-size: clamp(3rem, 6vw, 5.5rem);
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.hero-section h1 span {
+    color: #d9bd8c;
+    font-style: italic;
+}
+
+.hero-subtitle {
+    font-family: "Caveat", cursive;
+    font-size: 1.8rem;
+    color: #e2c99d;
+}
+
+.hero-description {
+    max-width: 450px;
+    color: #e0e4db;
+    margin: 25px 0 35px;
+}
+
+.diary-button {
+    background: var(--paper);
+    color: var(--green);
+    padding: 13px 25px;
+    border-radius: 0;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.diary-button:hover {
+    background: #d9bd8c;
+    color: var(--green);
+    transform: translateY(-3px);
+}
+
+.diary-button span {
+    margin-left: 12px;
+}
+
+.hero-photo {
+    position: relative;
+    background: white;
+    padding: 14px;
+    transform: rotate(2deg);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.hero-photo img {
+    aspect-ratio: 4 / 3;
+}
+
+.photo-label {
+    display: block;
+    padding: 12px 5px 3px;
+    text-align: center;
+    color: var(--ink);
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+}
+
+.tape {
+    position: absolute;
+    top: -15px;
+    left: 42%;
+    width: 80px;
+    height: 28px;
+    background: rgba(218, 194, 144, 0.8);
+    transform: rotate(-8deg);
+}
+
+.hero-note {
+    text-align: right;
+    color: #e2c99d;
+    margin-top: 25px;
+}
+
+
+/* ===== INTRODUCTION ===== */
+
+.intro-section {
+    padding: 100px 0;
+}
+
+.intro-paper {
+    max-width: 760px;
+    margin: auto;
+    padding: 70px 80px;
+    background: #eee0c7;
+    border: 1px solid #d8c39d;
+    box-shadow: 8px 8px 0 rgba(153, 122, 79, 0.12);
+    position: relative;
+}
+
+.intro-paper h2 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    color: var(--green);
+    margin-bottom: 25px;
+}
+
+.intro-paper p {
+    max-width: 540px;
+}
+
+.intro-paper .handwritten {
+    margin-top: 35px;
+}
+
+
+/* ===== COUNTRY SECTIONS ===== */
+
+.country-section {
+    padding: 100px 0;
+}
+
+.country-section.alternate {
+    background: #eee4d2;
+}
+
+.section-heading {
+    margin-bottom: 55px;
+}
+
+.chapter-number {
+    color: var(--brown);
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.section-heading h2 {
+    color: var(--green);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin: 15px 0;
+}
+
+.section-heading h2 span {
+    font-size: 0.55em;
+    font-style: italic;
+    color: var(--brown);
+}
+
+.section-heading p {
+    color: #6b6b5b;
+}
+
+
+/* ===== PHOTOGRAPHS ===== */
+
+.photo-frame {
+    position: relative;
+    background: white;
+    padding: 14px 14px 55px;
+    box-shadow: 0 8px 25px rgba(65, 55, 38, 0.12);
+    transform: rotate(-1deg);
+    transition: transform 0.4s ease;
+}
+
+.photo-frame:hover {
+    transform: rotate(0deg) translateY(-5px);
+}
+
+.photo-frame img {
+    aspect-ratio: 4 / 3;
+}
+
+.photo-frame.tilted {
+    transform: rotate(2deg);
+}
+
+.photo-frame.tilted:hover {
+    transform: rotate(0deg) translateY(-5px);
+}
+
+.photo-caption {
+    position: absolute;
+    bottom: 8px;
+    left: 20px;
+    font-size: 1.25rem;
+}
+
+.ending-photo {
+    position: relative;
+    background: white;
+    padding: 14px 14px 55px;
+    transform: rotate(-2deg);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.ending-photo img {
+    aspect-ratio: 4 / 3;
+}
+
+
+/* ===== MEMORY CARDS ===== */
+
+.memory-card {
+    position: relative;
+    background: #fff9ed;
+    border: 1px solid #ddc9a6;
+    padding: 40px 35px;
+    box-shadow: 6px 6px 0 rgba(153, 122, 79, 0.12);
+}
+
+.memory-label {
+    color: var(--brown);
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.memory-card h3 {
+    color: var(--green);
+    font-size: 2rem;
+    margin: 18px 0;
+}
+
+.memory-card p {
+    font-size: 0.95rem;
+    color: #626254;
+}
+
+.diary-note {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 18px;
+    background: #e9dfc9;
+    font-family: "Caveat", cursive;
+    font-size: 1.4rem;
+    color: var(--green);
+    transform: rotate(-2deg);
+}
+
+.page-number {
+    position: absolute;
+    right: 20px;
+    bottom: 12px;
+    font-size: 0.75rem;
+    color: #a18d6a;
+}
+
+
+/* ===== ENDING ===== */
+
+.ending-section {
+    padding: 110px 0;
+    background: var(--green);
+    color: var(--cream);
+}
+
+.ending-section h2 {
+    font-size: clamp(2.7rem, 5vw, 4.5rem);
+    margin-bottom: 30px;
+}
+
+.ending-section .eyebrow {
+    color: #d9bd8c;
+}
+
+.ending-section p {
+    color: #e0e4db;
+}
+
+.ending-section .ending-note {
+    color: #e2c99d;
+    font-size: 1.8rem;
+    margin-top: 25px;
+}
+
+
+/* ===== FOOTER ===== */
+
+.diary-footer {
+    text-align: center;
+    padding: 65px 0;
+    background: #eee0c7;
+    color: var(--green);
+}
+
+.diary-footer .handwritten {
+    font-size: 1.6rem;
+}
+
+.footer-title {
+    font-family: "Playfair Display", serif;
+    font-size: 1.5rem;
+    margin-top: 20px;
+}
+
+.footer-credit {
+    font-size: 0.8rem;
+    color: #80765f;
+}
+
+.back-to-top {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--green);
+    text-decoration: none;
+    border-bottom: 1px solid var(--brown);
+}
+
+.back-to-top:hover {
+    color: var(--brown);
+}
+
+
+/* ===== MOBILE RESPONSIVENESS ===== */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        padding: 65px 0;
+    }
+
+    .hero-section h1 {
+        font-size: 3.3rem;
+    }
+
+    .hero-photo {
+        margin-top: 20px;
+    }
+
+    .intro-section,
+    .country-section,
+    .ending-section {
+        padding: 65px 0;
+    }
+
+    .intro-paper {
+        padding: 40px 25px;
+    }
+
+    .memory-card {
+        padding: 30px 25px;
+    }
+
+    .section-heading h2 {
+        font-size: 2.7rem;
+    }
+
+    .section-heading h2 span {
+        display: block;
+        margin-top: 8px;
+    }
+}
